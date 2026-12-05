@@ -1,0 +1,16 @@
+name: LegendaryTnt
+version: 1.0.0
+main: ru.legendary.tnt.LegendaryTnt
+api-version: '1.21'
+description: Legendary infinite TNT minecart with a vanilla 5 second cooldown
+commands:
+  legendarytnt:
+    description: Give the legendary TNT minecart
+    usage: /legendarytnt [player]
+    aliases: [ltnt]
+    permission: legendarytnt.give
+permissions:
+  legendarytnt.give:
+    description: Allows giving the legendary TNT minecart
+    default: op
+    
